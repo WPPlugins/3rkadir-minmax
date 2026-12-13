@@ -1,0 +1,4 @@
+#woocommerce-product-data ul.wc-tabs li.wcmmq_options a::before {
+	content: "\f156";
+	font-family: Dashicons;
+}

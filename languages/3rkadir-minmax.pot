@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 3rkadir-MinMax 2.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/3rkadir-minmax\n"
+"POT-Creation-Date: 2026-12-09 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: 3rkadir-minmax\n"
+
+#: includes/class-admin.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "The maximum quantity cannot be lower than the minimum quantity. The maximum was set equal to the minimum."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Premium quantity limit management"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Quick links"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Products"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Categories"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Support"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "No limit"
+msgstr ""
+
+#: includes/class-admin.php
+#, php-format
+msgid "Min %1$s · Max %2$s"
+msgstr ""
+
+#: includes/class-admin.php
+#, php-format
+msgid "Min %s"
+msgstr ""
+
+#: includes/class-admin.php
+#, php-format
+msgid "Max %s"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Decrease"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Increase"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Rule active"
+msgstr ""
+
+#: includes/class-admin.php
+#: includes/class-category-rules.php
+#: includes/class-product-rules.php
+msgid "Minimum Quantity"
+msgstr ""
+
+#: includes/class-admin.php
+#: includes/class-category-rules.php
+#: includes/class-product-rules.php
+msgid "Maximum Quantity"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Clear"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Quantity limits"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Global rule"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Categories with a rule"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Products with a rule"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Rule priority"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "The most specific rule always wins."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Product rule"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Set in the product’s Quantity Limits tab. Overrides everything."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Category rule"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Used when the product has no rule."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Used when neither the product nor its category has a rule."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Global Rules"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Applies to every product that has no product or category rule. Leave empty or 0 for no limit."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Global Minimum Quantity"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Global Maximum Quantity"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Category Rules"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Limits entered here are saved to the category and can also be edited on the category screen. Product-level limits override category limits."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Search categories…"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Category"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "No categories match your search."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "No product categories found."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "You have unsaved changes."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Made by 3rkadir"
+msgstr ""
+
+#: includes/class-cart-validation.php
+#: includes/class-front.php
+#, php-format
+msgid "You can purchase a minimum of %s units of this product."
+msgstr ""
+
+#: includes/class-cart-validation.php
+#: includes/class-front.php
+#, php-format
+msgid "You can purchase a maximum of %s units of this product."
+msgstr ""
+
+#: includes/class-category-rules.php
+msgid "Leave empty or 0 for no limit. Product-level limits override category limits."
+msgstr ""
+
+#: includes/class-front.php
+msgid "The selected quantity is outside the allowed limits."
+msgstr ""
+
+#: includes/class-plugin.php
+msgid "3rkadir-MinMax is paused because an older version of this plugin (“3r-MinMax” or “WooCommerce Minimum Maksimum Adet Seçimi”) is still active. Deactivate it; all your settings are kept."
+msgstr ""
+
+#: includes/class-plugin.php
+msgid "3rkadir-MinMax requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-product-rules.php
+msgid "Quantity Limits"
+msgstr ""
+
+#: includes/class-product-rules.php
+msgid "Leave empty or 0 to use the category or global rule."
+msgstr ""
+
+#: 3rkadir-minmax.php
+msgid "Another copy of 3rkadir-MinMax is already active. Please deactivate and delete the older copy."
+msgstr ""
+

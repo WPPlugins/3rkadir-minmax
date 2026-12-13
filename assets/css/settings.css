@@ -1,0 +1,92 @@
+/**
+ * 3rkadir-MinMax - premium settings panel.
+ * Author: 3rkadir (https://github.com/3rkadir)
+ */
+.r3mm-page #wpwrap{background:#f4f5fb}
+.r3mm-page #wpbody-content{padding-bottom:40px}
+
+/* ---- Top bar ---- */
+.r3mm-bar{position:sticky;top:var(--wp-admin--admin-bar--height,32px);z-index:99;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 0 -20px;padding:14px 32px;color:#fff;background:linear-gradient(120deg,#0b1020 0%,#1e1b4b 55%,#4338ca 100%);box-shadow:0 6px 24px rgba(30,27,75,.28)}
+.r3mm-brand{display:flex;align-items:center;gap:14px}
+.r3mm-logo{display:block;border-radius:12px;box-shadow:0 4px 14px rgba(124,58,237,.55)}
+.r3mm-brand-text{display:flex;flex-direction:column;line-height:1.2}
+.r3mm-brand-text strong{font-size:19px;font-weight:800;letter-spacing:-.01em;color:#fff}
+.r3mm-brand-text span{font-size:12px;color:#c7d2fe}
+.r3mm-ver{padding:3px 10px;font-size:11px;font-weight:700;color:#e0e7ff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);border-radius:999px}
+.r3mm-nav{display:flex;gap:6px;flex-wrap:wrap}
+.r3mm-nav a{padding:8px 14px;font-size:13px;font-weight:600;color:#e0e7ff;text-decoration:none;background:rgba(255,255,255,.08);border-radius:10px;transition:background .15s}
+.r3mm-nav a:hover,.r3mm-nav a:focus{color:#fff;background:rgba(255,255,255,.2);outline:none}
+
+/* ---- Layout ---- */
+.r3mm-wrap{max-width:1040px;margin:28px 20px 0 2px;color:#0f172a}
+.r3mm-wrap *{box-sizing:border-box}
+.r3mm-title{margin:0 0 18px!important;padding:0!important;font-size:28px;font-weight:800;letter-spacing:-.02em;color:#0f172a}
+.r3mm-wrap .notice{margin:0 0 16px;border-radius:12px}
+.r3mm-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:20px}
+.r3mm-stat{display:flex;flex-direction:column;gap:6px;padding:20px 22px;color:#fff;border-radius:18px;background:linear-gradient(135deg,#4f46e5,#7c3aed);box-shadow:0 10px 24px rgba(79,70,229,.25)}
+.r3mm-stat:nth-child(2){background:linear-gradient(135deg,#0ea5e9,#4f46e5)}
+.r3mm-stat:nth-child(3){background:linear-gradient(135deg,#7c3aed,#db2777)}
+.r3mm-stat-label{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.r3mm-stat-value{font-size:26px;font-weight:800;line-height:1.15}
+.r3mm-card{margin-bottom:20px;padding:26px 28px;background:#fff;border:1px solid #e6e8f2;border-radius:20px;box-shadow:0 4px 18px rgba(15,23,42,.05)}
+.r3mm-card h2{margin:0 0 4px;padding:0;font-size:18px;font-weight:800;color:#0f172a}
+.r3mm-sub{margin:0 0 18px;font-size:13px;color:#64748b}
+.r3mm-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ---- Priority flow ---- */
+.r3mm-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.r3mm-flow li{position:relative;display:flex;gap:14px;align-items:flex-start;padding:16px;background:#f8f9ff;border:1px solid #e6e8f2;border-radius:14px}
+.r3mm-flow b{flex:0 0 34px;display:grid;place-items:center;height:34px;font-size:15px;color:#fff;background:linear-gradient(135deg,#4f46e5,#7c3aed);border-radius:10px}
+.r3mm-flow li:nth-child(2) b{opacity:.85}
+.r3mm-flow li:nth-child(3) b{opacity:.7}
+.r3mm-flow strong{display:block;font-size:14px;color:#0f172a}
+.r3mm-flow span{display:block;margin-top:2px;font-size:12px;line-height:1.45;color:#64748b}
+
+/* ---- Fields ---- */
+.r3mm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.r3mm-field label{display:block;margin-bottom:8px;font-size:13px;font-weight:700;color:#334155}
+.r3mm-stepper{display:inline-flex;align-items:stretch;background:#f8f9ff;border:1.5px solid #dfe3f1;border-radius:12px;overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.r3mm-stepper:focus-within{border-color:#6366f1;box-shadow:0 0 0 4px rgba(99,102,241,.15)}
+.r3mm-stepper button{width:40px;padding:0;font-size:18px;font-weight:600;line-height:1;color:#4f46e5;background:transparent;border:0;cursor:pointer;transition:background .15s}
+.r3mm-stepper button:hover{background:#eef0ff}
+.r3mm-stepper input[type=number]{width:84px;min-height:42px;padding:0 4px;font-size:16px;font-weight:700;text-align:center;color:#0f172a;background:#fff;border:0;border-left:1.5px solid #dfe3f1;border-right:1.5px solid #dfe3f1;border-radius:0;box-shadow:none;-moz-appearance:textfield}
+.r3mm-stepper input[type=number]::-webkit-outer-spin-button,.r3mm-stepper input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.r3mm-stepper input:focus{outline:none;box-shadow:none}
+
+/* ---- Category table ---- */
+.r3mm-search{width:260px;max-width:100%;min-height:42px;padding:0 14px;font-size:14px;background:#f8f9ff;border:1.5px solid #dfe3f1;border-radius:12px;box-shadow:none}
+.r3mm-search:focus{border-color:#6366f1;box-shadow:0 0 0 4px rgba(99,102,241,.15);outline:none}
+.r3mm-table-wrap{margin-top:14px;overflow-x:auto;border:1px solid #e6e8f2;border-radius:14px}
+.r3mm-table{width:100%;min-width:560px;border-collapse:collapse}
+.r3mm-table th{padding:12px 16px;font-size:11px;font-weight:700;letter-spacing:.05em;text-align:left;text-transform:uppercase;color:#64748b;background:#f8f9ff;border-bottom:1px solid #e6e8f2}
+.r3mm-table td{padding:10px 16px;vertical-align:middle;border-bottom:1px solid #eef0f8}
+.r3mm-table tr:last-child td{border-bottom:0}
+.r3mm-row:hover td{background:#fafbff}
+.r3mm-row.is-changed td{background:#fffbeb}
+.r3mm-row .r3mm-stepper input[type=number]{width:70px;min-height:36px;font-size:14px}
+.r3mm-row .r3mm-stepper button{width:32px}
+.r3mm-cat strong{font-size:14px;color:#0f172a}
+.r3mm-branch{color:#94a3b8}
+.r3mm-badge{display:none;margin-left:8px;padding:2px 9px;font-size:11px;font-weight:700;color:#065f46;background:#d1fae5;border-radius:999px}
+.r3mm-row.has-rule .r3mm-badge{display:inline-block}
+.r3mm-clear-cell{width:44px;text-align:right}
+.r3mm-clear{width:30px;height:30px;padding:0;font-size:18px;line-height:1;color:#94a3b8;background:transparent;border:0;border-radius:8px;cursor:pointer}
+.r3mm-clear:hover{color:#dc2626;background:#fee2e2}
+.r3mm-empty{margin:0;padding:22px;text-align:center;color:#64748b}
+
+/* ---- Save bar ---- */
+.r3mm-savebar{position:sticky;bottom:16px;z-index:50;display:flex;align-items:center;justify-content:flex-end;gap:16px;padding:12px 16px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border:1px solid #e6e8f2;border-radius:16px;box-shadow:0 10px 30px rgba(15,23,42,.12)}
+.r3mm-dirty{display:inline-flex;align-items:center;gap:8px;margin-right:auto;font-size:13px;font-weight:600;color:#b45309}
+.r3mm-dirty i{width:9px;height:9px;background:#f59e0b;border-radius:50%;animation:r3mm-pulse 1.4s infinite}
+.r3mm-save{min-height:44px;padding:0 28px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(135deg,#4f46e5,#7c3aed);border:0;border-radius:12px;box-shadow:0 8px 18px rgba(79,70,229,.35);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.r3mm-save:hover{transform:translateY(-1px);box-shadow:0 12px 22px rgba(79,70,229,.42)}
+.r3mm-save:focus-visible{outline:3px solid #a5b4fc;outline-offset:2px}
+.r3mm-foot{margin:18px 0 0;text-align:center;font-size:12px;color:#94a3b8}
+@keyframes r3mm-pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@media (max-width:782px){
+	.r3mm-bar{margin-left:-10px;padding:12px 16px;top:var(--wp-admin--admin-bar--height,46px)}
+	.r3mm-wrap{margin-right:10px}
+	.r3mm-card{padding:20px 16px}
+}
+@media (max-width:600px){.r3mm-bar{position:static}}
+@media (prefers-reduced-motion:reduce){.r3mm-dirty i{animation:none}.r3mm-save{transition:none}}
